@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>STEMROBOTICS MID-TERM EXAMINATION 2026 GCSL</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkgreen;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        .question {
+            margin-bottom: 20px;
+            padding: 10px;
+            border-left: 4px solid green;
+            background: #fafafa;
+        }
+
+        button {
+            display: block;
+            margin: 20px auto;
+            padding: 12px 25px;
+            font-size: 18px;
+            background: green;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: darkgreen;
+        }
+
+        #result {
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        .correct {
+            color: green;
+            font-weight: bold;
+        }
+
+        .wrong {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>STEMROBOTICS MID-TERM EXAMINATION 2026 GCSL</h1>
+    <h2>Basic 2 - Wildlife Game in Scratch</h2>
+
+    <form id="quizForm">
+
+        <div class="question">
+            <p>1. What is Scratch mainly used for?</p>
+            <input type="radio" name="q1" value="A"> A. Cooking food<br>
+            <input type="radio" name="q1" value="B"> B. Creating games and animations<br>
+            <input type="radio" name="q1" value="C"> C. Driving cars<br>
+            <input type="radio" name="q1" value="D"> D. Reading books<br>
+        </div>
+
+        <div class="question">
+            <p>2. In the Wildlife Game, which sprite could be the main character?</p>
+            <input type="radio" name="q2" value="A"> A. Lion<br>
+            <input type="radio" name="q2" value="B"> B. Table<br>
+            <input type="radio" name="q2" value="C"> C. Pencil<br>
+            <input type="radio" name="q2" value="D"> D. Chair<br>
+        </div>
+
+        <div class="question">
+            <p>3. Which block starts a Scratch project when the green flag is clicked?</p>
+            <input type="radio" name="q3" value="A"> A. Move 10 steps<br>
+            <input type="radio" name="q3" value="B"> B. Say Hello<br>
+            <input type="radio" name="q3" value="C"> C. When Green Flag Clicked<br>
+            <input type="radio" name="q3" value="D"> D. Wait 1 second<br>
+        </div>
+
+        <div class="question">
+            <p>4. What can the player collect in a wildlife game to earn points?</p>
+            <input type="radio" name="q4" value="A"> A. Trees<br>
+            <input type="radio" name="q4" value="B"> B. Animal food<br>
+            <input type="radio" name="q4" value="C"> C. Desks<br>
+            <input type="radio" name="q4" value="D"> D. Books<br>
+        </div>
+
+        <div class="question">
+            <p>5. Which variable can keep track of the player's points?</p>
+            <input type="radio" name="q5" value="A"> A. Animal Name<br>
+            <input type="radio" name="q5" value="B"> B. Score<br>
+            <input type="radio" name="q5" value="C"> C. Costume<br>
+            <input type="radio" name="q5" value="D"> D. Sound<br>
+        </div>
+
+        <div class="question">
+            <p>6. What happens when the player touches a dangerous animal in the game?</p>
+            <input type="radio" name="q6" value="A"> A. Score increases<br>
+            <input type="radio" name="q6" value="B"> B. Nothing happens<br>
+            <input type="radio" name="q6" value="C"> C. Lose a life<br>
+            <input type="radio" name="q6" value="D"> D. Win the game<br>
+        </div>
+
+        <div class="question">
+            <p>7. Which block can make an animal move?</p>
+            <input type="radio" name="q7" value="A"> A. Move 10 Steps<br>
+            <input type="radio" name="q7" value="B"> B. Stop All<br>
+            <input type="radio" name="q7" value="C"> C. Hide<br>
+            <input type="radio" name="q7" value="D"> D. Show<br>
+        </div>
+
+        <div class="question">
+            <p>8. What is the background of a Scratch project called?</p>
+            <input type="radio" name="q8" value="A"> A. Sprite<br>
+            <input type="radio" name="q8" value="B"> B. Costume<br>
+            <input type="radio" name="q8" value="C"> C. Stage<br>
+            <input type="radio" name="q8" value="D"> D. Block<br>
+        </div>
+
+        <div class="question">
+            <p>9. What should happen when the player collects food?</p>
+            <input type="radio" name="q9" value="A"> A. Score decreases<br>
+            <input type="radio" name="q9" value="B"> B. Score increases<br>
+            <input type="radio" name="q9" value="C"> C. Game stops<br>
+            <input type="radio" name="q9" value="D"> D. Sprite disappears forever<br>
+        </div>
+
+        <div class="question">
+            <p>10. When does the player win the wildlife game?</p>
+            <input type="radio" name="q10" value="A"> A. When the score reaches the target<br>
+            <input type="radio" name="q10" value="B"> B. When the computer shuts down<br>
+            <input type="radio" name="q10" value="C"> C. When the sprite hides<br>
+            <input type="radio" name="q10" value="D"> D. When the stage changes color<br>
+        </div>
+
+        <button type="button" onclick="gradeQuiz()">Submit Exam</button>
+
+    </form>
+
+    <div id="result"></div>
+
+</div>
+
+<script>
+function gradeQuiz() {
+
+    const answers = {
+        q1: "B",
+        q2: "A",
+        q3: "C",
+        q4: "B",
+        q5: "B",
+        q6: "C",
+        q7: "A",
+        q8: "C",
+        q9: "B",
+        q10: "A"
+    };
+
+    let score = 0;
+
+    for (let q in answers) {
+        let selected = document.querySelector(`input[name="${q}"]:checked`);
+        if (selected && selected.value === answers[q]) {
+            score++;
+        }
+    }
+
+    document.getElementById("result").innerHTML =
+        `<span class="correct">Score: ${score}/10</span><br><br>
+        Correct Answers:<br>
+        1-B, 2-A, 3-C, 4-B, 5-B, 6-C, 7-A, 8-C, 9-B, 10-A`;
+}
+</script>
+
+</body>
+</html>
